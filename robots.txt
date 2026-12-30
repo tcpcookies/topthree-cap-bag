@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://tcpcookies.github.io/topthree-cap-bag/sitemap.xml
